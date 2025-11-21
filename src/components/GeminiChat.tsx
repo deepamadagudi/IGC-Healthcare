@@ -56,7 +56,7 @@ const GeminiChat: React.FC<GeminiChatProps> = ({ inline = false }) => {
           display: "flex",
           flexDirection: "column",
           padding: "10px",
-          height: "400px",
+          height: "350px",
         }}
       >
         {/* Header */}
@@ -124,7 +124,7 @@ const GeminiChat: React.FC<GeminiChatProps> = ({ inline = false }) => {
             onClick={handleSend}
             disabled={isLoading}
             style={{
-              padding: "10px 14px",
+              padding: "10px 6px",
               background: isLoading ? "#ccc" : "#007bff",
               color: "white",
               border: "none",
@@ -146,7 +146,7 @@ const GeminiChat: React.FC<GeminiChatProps> = ({ inline = false }) => {
         onClick={() => setOpen((prev) => !prev)}
         style={{
           position: "fixed",
-          bottom: "20px",
+          bottom: "25px",
           right: "20px",
           width: "60px",
           height: "60px",

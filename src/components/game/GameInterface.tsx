@@ -86,8 +86,11 @@ export const GameInterface = () => {
           Your personal cybersecurity expert for healthcare. Learn to protect patientdata, recognize threats through interactive AI coaching.
         </p>
       </div>
-      <Card className="hover:shadow-lg transition-all h-100">
-        <CardHeader>
+       <div>
+            <GeminiChat inline />
+      </div>
+      {/*<Card className="hover:shadow-lg transition-all h-100">
+         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             <Play className="h-5 w-5" />
             AI Chat
@@ -101,7 +104,7 @@ export const GameInterface = () => {
             <GeminiChat inline />
           </div>
         </CardContent>
-      </Card>
+      </Card> */}
 
 
       <PlayerStats player={player} />
